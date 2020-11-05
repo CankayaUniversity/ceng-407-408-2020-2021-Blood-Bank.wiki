@@ -1,0 +1,1 @@
+[About Blapp Bank](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Blood-Bank/wiki/Blapp-Bank---A-brief-innovation-on-Blood-Bank-System)
