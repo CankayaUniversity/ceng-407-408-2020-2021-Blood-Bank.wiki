@@ -1,1 +1,3 @@
-[About Blapp Bank](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Blood-Bank/wiki/Blapp-Bank---A-brief-innovation-on-Blood-Bank-System)
+* [About Blapp Bank](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Blood-Bank/wiki/Blapp-Bank---A-brief-innovation-on-Blood-Bank-System)
+
+* [Project Work Plan](https://drive.google.com/file/d/18yh3-zgU4-rkFJ4ZXjJ_uXUryok4SDxK/view?usp=sharing)
