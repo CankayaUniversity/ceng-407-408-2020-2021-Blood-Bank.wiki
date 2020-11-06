@@ -1,5 +1,9 @@
 # Abstract
 
+Blapp Bank Project is a project that inspired by a current blood bank regulations and rules. In aphysical blood bank, the donator has no income of any kind and the needer has to find a donation of 8 units of this blood type. Otherwise the needer has a debt in terms of blood. In many and many research, if there is a "achievement system" involved in this kind of "fear controlled" activities, there will be enormous amount of increase in participations. Therefore we thought an app of a blood bank that includes a credit system that governments could easily track and the blood needers' live will be saved. But the system couldn't completed with only government and needers, there should be donators. In this aspect we will use the achievement system. 
+
+Our application has 2 sides. First one is a web application that includes all properties we lined up above. The second part is the mobile part. We will use the smartphone technology, Artificial Intelligence, location services and (if possible) usage ratings.
+
 Artificial intelligence (AI), is intelligence demonstrated by machines, unlike the natural intelligence displayed by humans and animals. Leading AI textbooks define the field as the study of "intelligent agents": any device that perceives its environment and takes actions that maximize its chance of successfully achieving its goals. Colloquially, the term "artificial intelligence" is often used to describe machines (or computers) that mimic "cognitive" functions that humans associate with the human mind, such as "learning" and "problem solving".
 
 Our goal with the artificial intelligence is to implement AI efficiently to our Blapp Bank System; which is a Account-Credit involved online Blood Bank design. The AI simply matches the person A ( blood-needer) and B (blood-donator) via it's 3 attribute: Patients' record, city and age (There may be a 4th attribute: credit).
@@ -16,7 +20,9 @@ Artificial intelligence was founded as an academic discipline in 1955, and in th
 
 The traditional problems (or goals) of AI research include reasoning, knowledge representation, planning, learning, natural language processing, perception and the ability to move and manipulate objects. General intelligence is among the field's long-term goals. Approaches include statistical methods, computational intelligence, and traditional symbolic AI. Many tools are used in AI, including versions of search and mathematical optimization, artificial neural networks, and methods based on statistics, probability and economics. The AI field draws upon computer science, information engineering, mathematics, psychology, linguistics, philosophy, and many other fields.
 
-## 2) Artifical Intelligence in Literature 
+## 2)Background
+ 
+    Artificial Intelligence is at our daily lives in almost 15 years. Every major industry is taking benefit of AI. Industries such as manpower involved are much more conservative about AI. Our main goal is to enter a new area that does not approves AI yet so we choose medical industry to apply that. 
 
 ### 2.1) AI in Medical Industry
 
