@@ -42,14 +42,14 @@ One reason why we’re all obsessed with Netflix and chill is because, Netflix p
 
 With the growing advancement in AI, in the near future, it may be possible for consumers on the web to buy products by snapping a photo of it. Companies like CamFind and their competitors are experimenting this already. ""([Link])(https://www.edureka.co/blog/artificial-intelligence-applications/))
 
-We are using this information on matchmaking the two accounts on the application. "Marketing" and "Matchmaking" are codependent term in this aspect. 
+We are using this information on matchmaking the two accounts on the application. "Marketing" and "Matchmaking" are codependent term in this aspect. In marketing in AI, (if i have to explain it simply) there is a customer, dealer match, or, in some other applications of it customer, product match. Therefore this technology is essential for us. 
 
 ### 2.3) AI in Matching Accounts
 
 
 ""As Valentine’s day approaches, the topic of dating and with that, dating apps, creeps up in people’s minds. Some have used it, some have no interest, and some might be curious about using it. Irrespective of people’s opinions on dating apps, I find that an interesting topic here is that of the algorithms behind the scenes. The math, or lack of sometimes, behind the recommendations people see when interacting with these apps. As a data scientist, there are many things one has to look at when working with a dating app. In the past, I have had experience in social networking apps where the purpose was to recommend people that should connect with each other."" ([Link])(https://ople.ai/ai-blog/ai-matchmaking-is-real/)
 
-In here, we  will use this information to make a match on related people, therefore it gives similarity to our application on "matchmaking" process. We inspired this from "dating" applications.
+In here, we  will use this information to make a match on related people, therefore it gives similarity to our application on "matchmaking" process. We inspired this from "dating" applications. In dating algorithms, basically,  if someone looking for a similar age match, the algorithm brings that person options of subject filter. We have to use this technology to match donator and needer in the filter of age and location. There is no practical way to match a person who is in Ankara and the other one is in Van.
 
 ### 2.4) AI in Autobots 
 ""These days Virtual assistants have become a very common technology. Almost every household has a virtual assistant that controls the appliances at home. A few examples include Siri, Cortana, which are gaining popularity because of the user experience they provide.
@@ -60,6 +60,7 @@ Another example is the Google’s virtual assistant called Google Duplex, that h
 
 The device uses Natural language processing and machine learning algorithms to process human language and perform tasks such as manage your schedule, control your smart home, make a reservation and so on."" ([Link])(https://www.edureka.co/blog/artificial-intelligence-applications/)
 
+In our project, donators and needers questions could not exactly covered by "Frequently Asked Question" tab. We have to use the autobots that learns from every donator or needer or interested person and answers for it. 
 
 ## 3) Similar Applications 
 
