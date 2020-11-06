@@ -22,7 +22,7 @@ The traditional problems (or goals) of AI research include reasoning, knowledge 
 
 ## 2)Background
  
-    Artificial Intelligence is at our daily lives in almost 15 years. Every major industry is taking benefit of AI. Industries such as manpower involved are much more conservative about AI. Our main goal is to enter a new area that does not approves AI yet so we choose medical industry to apply that. 
+Artificial Intelligence is at our daily lives in almost 15 years. Every major industry is taking benefit of AI. Industries such as manpower involved are much more conservative about AI. Our main goal is to enter a new area that does not approves AI yet so we choose medical industry to apply that. 
 
 ### 2.1) AI in Medical Industry
 
