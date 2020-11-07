@@ -59,6 +59,8 @@ We are using this information on matchmaking the two accounts on the application
 
 ""As Valentine’s day approaches, the topic of dating and with that, dating apps, creeps up in people’s minds. Some have used it, some have no interest, and some might be curious about using it. Irrespective of people’s opinions on dating apps, I find that an interesting topic here is that of the algorithms behind the scenes. The math, or lack of sometimes, behind the recommendations people see when interacting with these apps. As a data scientist, there are many things one has to look at when working with a dating app. In the past, I have had experience in social networking apps where the purpose was to recommend people that should connect with each other."" ([Link])(https://ople.ai/ai-blog/ai-matchmaking-is-real/)
 
+To match an account to another, for a simple developer, this may seem a basic "if-else" algorithm. AI makes everything simpler and it makes assumptions more clear, more common and more accurate way. If someone loves puppies, he/she would like to be with a person who likes puppies. This simple assumption could made from people but AI makes everything more clear; it asks "what kind of puppies", "what kind of love are we talking about", "what is a puppy" etc. and defines terms more clearly. It can make assumptions that no one event think of for 10 days in 5 seconds, therefore we need this aspect in our every-day lives, and even on our romatic lives.
+
 In here, we  will use this information to make a match on related people, therefore it gives similarity to our application on "matchmaking" process. We inspired this from "dating" applications. In dating algorithms, basically,  if someone looking for a similar age match, the algorithm brings that person options of subject filter. We have to use this technology to match donator and needer in the filter of age and location. There is no practical way to match a person who is in Ankara and the other one is in Van.
 
 ### 2.4) AI in Autobots 
@@ -69,6 +71,12 @@ Amazon’s Echo is an example of how Artificial Intelligence can be used to tran
 Another example is the Google’s virtual assistant called Google Duplex, that has astonished millions of people. Not only can it respond to calls and book appointments for you, but it also adds a human touch.
 
 The device uses Natural language processing and machine learning algorithms to process human language and perform tasks such as manage your schedule, control your smart home, make a reservation and so on."" ([Link])(https://www.edureka.co/blog/artificial-intelligence-applications/)
+
+About 15 years ago, autobot term defines just a game. A game that near-15-years-older are making fun of. If you ask some funny and meaningless questions, it says "i dont understand" and since it wasn't coded to do the action or answer that meaningless question; it gets "exit"case. 
+
+Today, if you do the same action, you will get an enormous data that autobot could gives you and you may actually get an answer to your question. This is fascinating. Today the term evolved into maybe the most physical version of "intelligence" that we may code. It can act independent from the code it belongs to and in small aspects, it can change its' code. 
+
+In 2018, facebook AI has attached to the internet and 10 minutes later, the autobot became Nazi fan, racist and fascist at the same time. It takes almost every data from people and blends it, therefore we can say that it is reflection of casual people. Autobots can be amazing if it could coded perfectly.
 
 In our project, donators and needers questions could not exactly covered by "Frequently Asked Question" tab. We have to use the autobots that learns from every donator or needer or interested person and answers for it. 
 
