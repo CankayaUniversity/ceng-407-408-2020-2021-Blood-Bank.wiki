@@ -30,6 +30,10 @@ Artificial Intelligence is at our daily lives in almost 15 years. Every major in
 
 The first of these algorithms is one of the multiple existing examples of an algorithm that outperforms doctors in image classification tasks. In the fall of 2018, researchers at Seoul National University Hospital and College of Medicine developed an AI algorithm called DLAD (Deep Learning based Automatic Detection) to analyze chest radiographs and detect abnormal cell growth, such as potential cancers. The algorithm’s performance was compared to multiple physician’s detection abilities on the same images and outperformed 17 of 18 doctors."" ([Link])(http://sitn.hms.harvard.edu/flash/2019/artificial-intelligence-in-medicine-applications-implications-and-limitations/))
 
+Artificial intelligence in Medical Industry is becoming so essential that human errors are ommitted. Since "biology" is so complicated, AI cannot take action on major issues but in small aspect, AI is so important. In pathology (the tissue science branch of medicine) AI is making tissue cancers appear. It can paint the infected tissue by "uncommon" situations method and cancer tissue is shining when process occured. Medical Industry workers are also using AI in so many ways. For example in Hospitals, nurses, secretaries and MDs are going to a watch. In lots of hospitals there is a system that makes  medical workers takes shift automatically that AI gives them their shift dates. 
+
+AI is making this fortress (medical industry) entry. And we will see much more entrance in sub categories of it. Maybe there is a years of years to take AI control of whole industry but we can see that even in few years of its entrance, entire industry becoming questioning themselves that AI error margin is narrow. In many research, AI don't make any errors on low-level illnesses. 
+
 As seen here, Artificial Intelligence is now used in to diagnose Pathological disorders and simple infected tissue membranes. We will use this information to develop our application in various ways, in future. 
 
 ### 2.2) AI in Marketing
@@ -41,6 +45,12 @@ In the early 2000s, if we searched an online store to find a product without kno
 One reason why we’re all obsessed with Netflix and chill is because, Netflix provides highly accurate predictive technology based on customer’s reactions to films. It examines millions of records to suggest shows and films that you might like based on your previous actions and choices of films. As the data set grows, this technology is getting smarter and smarter every day.
 
 With the growing advancement in AI, in the near future, it may be possible for consumers on the web to buy products by snapping a photo of it. Companies like CamFind and their competitors are experimenting this already. ""([Link])(https://www.edureka.co/blog/artificial-intelligence-applications/))
+
+In globalised and utopic world, everyone could buy everything they want and everyone has a budget to get them. Actually, this utopic aspect is one of the near-utopic situation thanks to AI. A man who has no wife, no son or daughter but rich, will not buy any child diapers. Humans can think this relation and this is a basic explanation on unnecessary spending. Could AI do that relation without knowing any data? Absolutely it will in future. It may be seem dangerous that AI could make assumptions on us but this is essential to prevent almost everything but privacy. 
+
+Privacy is a tricky thing though, since MySpace has launched, people give their personal data to everywhere. Our data is roaming around the world and 20 years ago, this data is actually called "gibberish" but today, we use them to make a customer-manipulation via advertisements. If you send a music video of your favourite band from 55 years ago on your facebook wall, the ad algorithm "thinks" that you love "vintage" genre, therefore you get vintage ads. 
+
+We gave our privacy with our own hands, so why don't we use them to make a smart spending? 
 
 We are using this information on matchmaking the two accounts on the application. "Marketing" and "Matchmaking" are codependent term in this aspect. In marketing in AI, (if i have to explain it simply) there is a customer, dealer match, or, in some other applications of it customer, product match. Therefore this technology is essential for us. 
 
