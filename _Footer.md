@@ -3,3 +3,5 @@
 * [Project Work Plan](https://drive.google.com/file/d/18yh3-zgU4-rkFJ4ZXjJ_uXUryok4SDxK/view?usp=sharing)
 
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Blood-Bank/wiki/Literature-Review)
+
+* [SDD] (https://drive.google.com/file/d/1HmNyZaWTCDfgFEoDupgmnb9wZFY9SdGL/view?usp=sharing)
