@@ -4,4 +4,4 @@
 
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Blood-Bank/wiki/Literature-Review)
 
-[SDD](https://drive.google.com/file/d/1HmNyZaWTCDfgFEoDupgmnb9wZFY9SdGL/view?usp=sharing)
+* [SDD](https://drive.google.com/file/d/1HmNyZaWTCDfgFEoDupgmnb9wZFY9SdGL/view?usp=sharing)
