@@ -8,4 +8,4 @@
 
 * [SRS (Missing Parts Available)](https://drive.google.com/file/d/1A1aO7sQ89hmuEA26uYUaSAYZ5HR4l3gi/view?usp=sharing)
 
-* [Project Test Plan] (https://drive.google.com/file/d/1HZhaMN0wA9Em8Nm_z0hyCX7mrCdX_btO/view?usp=sharing)
+* [Project Test Plan](https://drive.google.com/file/d/1HZhaMN0wA9Em8Nm_z0hyCX7mrCdX_btO/view?usp=sharing)
