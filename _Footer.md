@@ -12,4 +12,4 @@
 
 * [Project Poster](https://drive.google.com/file/d/1IYZ2Bc0aKXUZ2XpBtqscy5zKo99sR0Od/view?usp=sharing)
 
-* [Project Video]
+* [Project Video](https://youtu.be/1sza4bemh9s
